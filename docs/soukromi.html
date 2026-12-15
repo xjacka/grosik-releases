@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grošík – zásady ochrany soukromí</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← Grošík</a></p>
+  <h1>Zásady ochrany soukromí</h1>
+  <p class="meta">Platí od 15. 12. 2026.</p>
+
+  <div class="card">
+    <p>Grošík je aplikace pro přehled osobních výdajů. Nemá žádný vlastní server
+    ani účty: <strong>všechna data jsou jen v tvém telefonu nebo prohlížeči</strong>
+    a kam dál putují, rozhoduješ ty.</p>
+  </div>
+
+  <div class="card">
+    <h2>Co aplikace ukládá</h2>
+    <p>Platby, kategorie, štítky, prodejny, osoby a nastavení, které zadáš. Ukládají
+    se v úložišti aplikace v telefonu (na webu v prohlížeči). API klíč k AI
+    a otisk PINu jsou šifrovaně v systémovém úložišti (Android Keystore).</p>
+  </div>
+
+  <div class="card">
+    <h2>Kdy data opouštějí zařízení</h2>
+    <table>
+      <tr><th>Kdy</th><th>Komu</th><th>Co</th></tr>
+      <tr><td>Zapneš zálohu na Google Disk</td><td>Google (tvůj Google účet)</td><td>celou zálohu dat do skryté složky aplikace na tvém Disku; aplikace má přístup jen k této složce</td></tr>
+      <tr><td>Automatická záloha Androidu (zapíná se v telefonu)</td><td>Google (tvůj Google účet)</td><td>data aplikace kromě API klíče a PINu</td></tr>
+      <tr><td>Použiješ AI (Claude) s vlastním API klíčem</td><td>Anthropic</td><td>jen fotku nebo text, který sám vybereš, a názvy tvých kategorií a nejčastějších prodejen – ne částky ani historii plateb</td></tr>
+      <tr><td>Platba v cizí měně</td><td>Frankfurter (api.frankfurter.dev, kurzy ECB)</td><td>jen kód měny a datum, žádné tvé údaje</td></tr>
+      <tr><td>Vydaná verze aplikace (Android)</td><td>GitHub</td><td>dotaz na soubor s číslem nejnovější verze (nejvýš 2× denně) a stažení aktualizace, když ji potvrdíš</td></tr>
+      <tr><td>Export do CSV / záloha do souboru</td><td>kam soubor uložíš nebo pošleš</td><td>vybrané platby / všechna data</td></tr>
+    </table>
+    <p>Při každém spojení vidí druhá strana tvou IP adresu, jak je u internetu
+    obvyklé. Grošík neobsahuje reklamy, analytiku ani sledování a nikomu data
+    neprodává.</p>
+  </div>
+
+  <div class="card">
+    <h2>Rozpoznání účtenek bez AI</h2>
+    <p>Bez AI čte účtenky přímo telefon (Google ML Kit, model je v aplikaci)
+    a text z banky rozebírá aplikace sama. Nic se přitom neodesílá.</p>
+  </div>
+
+  <div class="card">
+    <h2>Smazání dat</h2>
+    <p>Data smažeš v Nastavení (Smazat všechny platby) nebo odinstalací aplikace.
+    Zálohy na Google Disku smažeš v Disku: Nastavení → Spravovat aplikace →
+    Grošík → Smazat skrytá data aplikace.</p>
+  </div>
+
+  <div class="card">
+    <h2>Kontakt</h2>
+    <p>Dotazy k soukromí: <a href="https://github.com/xjacka/grosik-releases/issues">GitHub Issues</a>.</p>
+  </div>
+</main>
+</body>
+</html>

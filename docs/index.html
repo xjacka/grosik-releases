@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grošík – přehled výdajů</title>
+<meta name="description" content="Grošík – jednoduchý přehled výdajů a příjmů pro Android. Data zůstávají v telefonu.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Grošík</h1>
+      <p>Přehled výdajů a příjmů pro Android. Data zůstávají v tvém telefonu.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Stáhnout</h2>
+    <p><a id="download" class="btn" href="https://github.com/xjacka/grosik-releases/releases/latest/download/grosik.apk" aria-disabled="true">Stáhnout APK</a></p>
+    <div id="version" class="meta">První verze se připravuje.</div>
+    <pre id="notes" hidden></pre>
+  </div>
+
+  <div class="card">
+    <h2>Instalace</h2>
+    <ol>
+      <li>Otevři stažený soubor <code>grosik.apk</code> v telefonu.</li>
+      <li>Telefon se jednou zeptá, jestli smí prohlížeč instalovat aplikace – povol to.</li>
+      <li>Další verze už nabídne Grošík sám: v aplikaci se ukáže pruh „Nová verze“ a aktualizace je na jedno klepnutí.</li>
+    </ol>
+    <p class="meta">Aplikace je podepsaná stále stejným klíčem, takže se aktualizace instalují přes původní verzi a data zůstanou.</p>
+  </div>
+
+  <div class="card">
+    <h2>Co umí</h2>
+    <ul>
+      <li>Zadání platby na jedné obrazovce s vlastní klávesnicí a počítáním.</li>
+      <li>Kategorie s ikonami, štítky, prodejny, za koho a kdo platil, opakování.</li>
+      <li>Cizí měny přepočtené kurzem ECB do hlavní měny.</li>
+      <li>Přehled po dnech až letech, hledání, filtry a grafy.</li>
+      <li>Čtení účtenek a SMS/e-mailů z banky, sdílení z jiných aplikací.</li>
+      <li>Import ze Spendee, export do CSV, záloha na Google Disk, zámek PINem a otiskem.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <a href="soukromi.html">Zásady ochrany soukromí</a> ·
+    <a href="https://github.com/xjacka/grosik-releases/releases">Všechny verze</a> ·
+    <a href="https://github.com/xjacka/grosik-releases/issues">Nahlásit problém</a>
+  </footer>
+</main>
+<script>
+fetch('version.json', {cache: 'no-store'})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(m => {
+    const a = m.android;
+    if (!a || !a.apk) return;
+    const btn = document.getElementById('download');
+    btn.href = a.apk;
+    btn.removeAttribute('aria-disabled');
+    btn.textContent = 'Stáhnout Grošík ' + a.version;
+    const mb = a.size ? ' · ' + (a.size / 1048576).toFixed(0) + ' MB' : '';
+    const d = a.date ? ' · ' + new Date(a.date).toLocaleDateString('cs-CZ') : '';
+    document.getElementById('version').textContent = 'Verze ' + a.version + d + mb;
+    if (a.notes) {
+      const n = document.getElementById('notes');
+      n.textContent = a.notes;
+      n.hidden = false;
+    }
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
