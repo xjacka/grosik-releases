@@ -58,7 +58,9 @@ fetch('version.json', {cache: 'no-store'})
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(m => {
     const a = m.android;
-    if (!a || !a.apk) return;
+    // Odkaz jen na release na GitHubu (ne cokoli, co by bylo ve version.json).
+    if (!a || typeof a.apk !== 'string' ||
+        !a.apk.startsWith('https://github.com/xjacka/grosik-releases/releases/download/')) return;
     const btn = document.getElementById('download');
     btn.href = a.apk;
     btn.removeAttribute('aria-disabled');
