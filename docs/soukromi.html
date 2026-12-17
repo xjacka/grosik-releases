@@ -24,18 +24,21 @@
     <p>Platby, kategorie, štítky, prodejny, osoby a nastavení, které zadáš. Ukládají
     se v úložišti aplikace v telefonu (na webu v prohlížeči). API klíč k AI
     a otisk PINu jsou šifrovaně v systémovém úložišti (Android Keystore).</p>
+    <p>Fotky účtenek, které k platbám přiložíš, jsou ve složce aplikace v telefonu.
+    Uchovávají se 2 roky od data nákupu (jde změnit v Nastavení → Účtenky), pak
+    se samy smažou; platby zůstanou.</p>
   </div>
 
   <div class="card">
     <h2>Kdy data opouštějí zařízení</h2>
     <table>
       <tr><th>Kdy</th><th>Komu</th><th>Co</th></tr>
-      <tr><td>Zapneš zálohu na Google Disk</td><td>Google (tvůj Google účet)</td><td>celou zálohu dat do skryté složky aplikace na tvém Disku; aplikace má přístup jen k této složce</td></tr>
-      <tr><td>Automatická záloha Androidu (zapíná se v telefonu)</td><td>Google (tvůj Google účet)</td><td>data aplikace kromě API klíče a PINu</td></tr>
+      <tr><td>Zapneš zálohu na Google Disk</td><td>Google (tvůj Google účet)</td><td>celou zálohu dat a fotky účtenek do skryté složky aplikace na tvém Disku; aplikace má přístup jen k této složce. Fotka smazané platby zmizí z Disku do 3 měsíců, fotka po době uchování při další záloze</td></tr>
+      <tr><td>Automatická záloha Androidu (zapíná se v telefonu)</td><td>Google (tvůj Google účet)</td><td>data aplikace kromě API klíče, PINu a fotek účtenek</td></tr>
       <tr><td>Použiješ AI (Claude) s vlastním API klíčem</td><td>Anthropic</td><td>jen fotku nebo text, který sám vybereš, a názvy tvých kategorií a nejčastějších prodejen – ne částky ani historii plateb</td></tr>
       <tr><td>Platba v cizí měně</td><td>Frankfurter (api.frankfurter.dev, kurzy ECB)</td><td>jen kód měny a datum platby (z něj jde poznat, kdy jsi platil v cizí měně), žádné částky ani jiné údaje</td></tr>
       <tr><td>Vydaná verze aplikace (Android)</td><td>GitHub</td><td>dotaz na soubor s číslem nejnovější verze (nejvýš 2× denně) a stažení aktualizace, když ji potvrdíš</td></tr>
-      <tr><td>Export do CSV / záloha do souboru</td><td>kam soubor uložíš nebo pošleš</td><td>vybrané platby / všechna data</td></tr>
+      <tr><td>Export do CSV / záloha do souboru</td><td>kam soubor uložíš nebo pošleš</td><td>vybrané platby / všechna data, případně i fotky účtenek (ZIP)</td></tr>
     </table>
     <p>Při každém spojení vidí druhá strana tvou IP adresu, jak je u internetu
     obvyklé. Grošík neobsahuje reklamy, analytiku ani sledování a nikomu data
