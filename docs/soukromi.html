@@ -27,6 +27,22 @@
     <p>Fotky účtenek, které k platbám přiložíš, jsou ve složce aplikace v telefonu.
     Uchovávají se 2 roky od data nákupu (jde změnit v Nastavení → Účtenky), pak
     se samy smažou; platby zůstanou.</p>
+    <p>Přibližná poloha plateb (zaokrouhlená zhruba na 100 m) se ukládá jen
+    u nových plateb zadaných na dnešek, aby šla v Analýze ukázat mapa plateb.
+    Aplikace k tomu žádá jen oprávnění k přibližné poloze. Poloha je u plateb
+    v telefonu a v tvých zálohách, do exportu CSV se nedává. Záznam vypneš
+    v Nastavení → Zadávání plateb a u každé platby ji jde odebrat.</p>
+    <p>Platby z oznámení (Android, výchozí vypnuto): když v Nastavení → Zadávání
+    plateb povolíš přístup k oznámením, Grošík čte jen oznámení z aplikací,
+    které vybereš (třeba aplikace tvé banky, Google Wallet nebo SMS), a to
+    jen ta s částkou (mimo peněženky i se slovem o platbě). Vezme z nich
+    částku, obchod a čas a připraví koncept platby; s povolenou polohou
+    i přibližnou polohu telefonu v tu chvíli (poslední známou, zaokrouhlenou
+    zhruba na 100 m). Všechna ostatní oznámení hned zahodí. Pro výběr
+    aplikací Grošík vidí seznam názvů aplikací s ikonou na ploše. Koncepty
+    čekají jen v telefonu (ne v zálohách Grošíku), dokud je neschválíš,
+    neupravíš nebo nezahodíš. Nic se nikam neodesílá. Přístup jde kdykoli
+    odebrat v nastavení Androidu.</p>
   </div>
 
   <div class="card">
@@ -37,6 +53,7 @@
       <tr><td>Automatická záloha Androidu (zapíná se v telefonu)</td><td>Google (tvůj Google účet)</td><td>data aplikace kromě API klíče, PINu a fotek účtenek</td></tr>
       <tr><td>Použiješ AI (Claude) s vlastním API klíčem</td><td>Anthropic</td><td>jen fotku nebo text, který sám vybereš, a názvy tvých kategorií a nejčastějších prodejen – ne částky ani historii plateb</td></tr>
       <tr><td>Platba v cizí měně</td><td>Frankfurter (api.frankfurter.dev, kurzy ECB)</td><td>jen kód měny a datum platby (z něj jde poznat, kdy jsi platil v cizí měně), žádné částky ani jiné údaje</td></tr>
+      <tr><td>Otevřeš mapu plateb v Analýze</td><td>OpenStreetMap (tile.openstreetmap.org)</td><td>jen požadavky na obrázky mapy oblasti, kterou si prohlížíš (z nich jde poznat zobrazená oblast), nejvýš na úroveň měst; žádné platby, částky ani uložené polohy</td></tr>
       <tr><td>Vydaná verze aplikace (Android)</td><td>GitHub</td><td>dotaz na soubor s číslem nejnovější verze (nejvýš 2× denně) a stažení aktualizace, když ji potvrdíš</td></tr>
       <tr><td>Export do CSV / záloha do souboru</td><td>kam soubor uložíš nebo pošleš</td><td>vybrané platby / všechna data, případně i fotky účtenek (ZIP)</td></tr>
     </table>
