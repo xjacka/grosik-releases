@@ -1,0 +1,11 @@
+{
+  "android": {
+    "version": "1.0.0",
+    "build": 2,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.0/grosik.apk",
+    "sha256": "e422a79f6204955b38c1184bfdb9ff0267218177d285a6c16eb4e3775e084ca3",
+    "size": 100621861,
+    "date": "2026-12-28",
+    "notes": "První vydání.\n\n- Zadání platby na jedné obrazovce: vlastní klávesnice s počítáním\n  (+ − × ÷), kategorie, za koho, štítky, poznámka; datum, prodejna, kdo\n  platil a opakování v řádku tlačítek (přejetím se přepínají). Co není\n  výchozí, je zvýrazněné.\n- Příjmy i výdaje, cizí měny s kurzem ECB přepočtené do hlavní měny.\n- Přehled po dnech, týdnech, měsících a letech; hledání, filtry a řazení\n  podle času, částky, obchodu, kategorie a osob se součty skupin.\n- Opakované platby: plánované jsou vidět dopředu a odděleně od\n  zaplacených; úprava a smazání jen této, této a dalších, nebo všech.\n- Analýza: koláč s ikonami kategorií, vývoj v čase, srovnání s minulým\n  obdobím, tři největší platby, štítky, prodejny, za koho, kdo platil,\n  kalendář útraty a mapa plateb.\n- Rodinné přehledy: neobvyklé výdaje, pevné a proměnlivé výdaje,\n  pravidelné platby s upozorněním na zdražení, průměr na člena rodiny.\n- Čtení účtenek a SMS/e-mailů z banky v telefonu, volitelně přes AI\n  (Claude); sdílení z jiných aplikací rovnou do Grošíku.\n- Fotky účtenek u plateb s nastavitelnou dobou uchování (výchozí 2 roky).\n- Platby z oznámení aplikací, které si vybereš (banka, Google Wallet, SMS):\n  Grošík připraví koncept ke schválení, pamatuje si kategorii obchodu\n  a stejnou platbu ze dvou aplikací ukáže jen jednou. Zapíná se\n  v Nastavení → Zadávání plateb.\n- Přibližná poloha plateb (jde vypnout).\n- Import ze Spendee, export do CSV, záloha do souboru a na Google Disk\n  včetně účtenek (automaticky, s vrácením obnovy).\n- Zámek PINem a otiskem prstu.\n- Aktualizace jedním klepnutím."
+  }
+}
