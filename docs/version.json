@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "1.0.1",
-    "build": 3,
-    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.1/grosik.apk",
-    "sha256": "094d3fa7aa1ab2c3706161e6585a075df9d8e18f2df414b80ae884a4d8d66ec3",
-    "size": 100720221,
-    "date": "2026-12-29",
-    "notes": "- Zadání platby se už neposouvá: celý formulář se vejde na obrazovku\n  a tlačítko „Uložit“ je vždy vidět celé, i s bannerem „Předvyplněno\n  z oznámení“, cizí měnou nebo větším písmem. Při psaní poznámky zůstane\n  formulář na místě. (Na nejmenších displejích se zhustí; na šířku se\n  obsah posouvá a tlačítko zůstává dole.)\n- Kategorie v okně: odkaz „Všechny kategorie“ (dřív „Další kategorie“)\n  otevře okno se všemi kategoriemi. Volba „Nejdřív vybrat kategorii“\n  otevře stejné okno nad formulářem hned u nové platby; když ho zavřeš,\n  zadáš nejdřív částku. Vybraná kategorie je ve formuláři vidět vždy.\n- Lehčí vzhled zadání platby: poznámka je bez podbarvení, jen s tenkou\n  linkou, klávesnice, tlačítka a rámečky jsou jemnější a karty mají slabší\n  stín. Výrazné zůstává to, co je jinak než obvykle, a tlačítko „Uložit“.\n- Opraveno – opakované platby: posun data přes přelom roku už nepřesune\n  rozvrh o rok; šablonám v cizí měně se doplní chybějící kurz.\n- Opraveno – platby z oznámení: číslo karty, datum, čas ani účet se už\n  nepřilepí k částce, zamítnuté platby a potvrzovací kódy nevytvoří\n  koncept a poznají se další měny (PLN, GBP, HUF, CHF…). Druhá stejná\n  platba později během dne, platba v jiném obchodě a vratka se už\n  neztratí jako duplicita.\n- Opraveno – účtenky: u slevy nebo zálohy se bere částka k úhradě a cena\n  v korunách s přepočtem na eura zůstane v korunách.\n- Opraveno – cizí měna: po změně dne se neuloží kurz k původnímu dni;\n  platba smazaná během stahování kurzů se nevrátí.\n- Opraveno – Analýza: příjmy a výdaje v čase mají stejné úseky i za\n  období „Vše“ a je vidět (a jde zrušit) hledání, ze kterého se počítá.\n- Opraveno – osoba označená „To jsem já“: její dřívější platby „za koho“\n  se počítají k „Já“. Při mazání osoby se počítají i platby za ni.\n- Opraveno – záloha na Google Disk: chyba u účtenek už nezpůsobí\n  opakované nahrávání celé zálohy; účtenky z druhého zařízení se nemažou\n  předčasně.\n- Opraveno – zámek: tlačítko Zpět na zamčené obrazovce nezavře\n  rozepsanou platbu pod ní a změna hodin zpět zámek neobejde.\n- Opraveno – nabídka aktualizace zůstane i po restartu aplikace, druhé\n  nasdílení během prvního se neztratí a import ze Spendee rozliší stejné\n  částky v různých měnách."
+    "version": "1.0.2",
+    "build": 4,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.2/grosik.apk",
+    "sha256": "dd1bb5b3f9fd6358bc070013884eacef6b9546f63ff4fba170b6b11f0ee1bfa1",
+    "size": 100736893,
+    "date": "2026-12-31",
+    "notes": "- Import ze Spendee je ověřený na skutečném exportu. Nové kategorie\n  jako Domov, IT, Rybaření, Motorka, Střelba, Outdoor nebo Prodej\n  dostanou při importu výstižnou ikonu; nové ikony jdou vybrat i ručně.\n- Import ze Spendee převede štítek pojmenovaný jako uložená prodejna nebo\n  osoba (i s emoji, třeba „Hruška 🍐“) do pole prodejna nebo za koho.\n  Před importem uvidíš, co se převede a které štítky vzniknou."
   }
 }
