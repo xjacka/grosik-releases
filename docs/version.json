@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "1.0.5",
-    "build": 7,
-    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.5/grosik.apk",
-    "sha256": "a6e632a1732500782a54b9b4301c104c0f76200ba11fe4cfc30c2210f9ee57aa",
-    "size": 100982737,
+    "version": "1.0.6",
+    "build": 8,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.6/grosik.apk",
+    "sha256": "0f37abb4465c2ffefd5097f8c53706517ecf18b8b39cf962cc3b51da3ee62d08",
+    "size": 100982841,
     "date": "2027-01-01",
-    "notes": "- Zadání platby: přidání osoby v řádku „Za koho“ je jako první a jen\n  jako ikonka, stejně jako u štítků."
+    "notes": "- Kategorie mají pevné pořadí, samy se už nepřehazují podle toho, jak\n  často je používáš. Jsou podle abecedy, dokud si je v Nastavení →\n  Kategorie nepřetáhneš podle sebe; tlačítkem nahoře se k abecedě\n  vrátíš. Dřívější ruční pořadí je potřeba nastavit znovu.\n- Opraveno: u jízdenky na autobus Grošík nenavrhne kategorii „Auto“."
   }
 }
