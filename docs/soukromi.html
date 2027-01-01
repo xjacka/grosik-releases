@@ -11,7 +11,7 @@
 <main>
   <p><a href="./">← Grošík</a></p>
   <h1>Zásady ochrany soukromí</h1>
-  <p class="meta">Platí od 15. 12. 2026.</p>
+  <p class="meta">Platí od 1. 1. 2027.</p>
 
   <div class="card">
     <p>Grošík je aplikace pro přehled osobních výdajů. Nemá žádný vlastní server
@@ -29,7 +29,11 @@
     se samy smažou; platby zůstanou.</p>
     <p>Přibližná poloha plateb (zaokrouhlená zhruba na 100 m) se ukládá jen
     u nových plateb zadaných na dnešek, aby šla v Analýze ukázat mapa plateb.
-    Aplikace k tomu žádá jen oprávnění k přibližné poloze. Poloha je u plateb
+    K tomu stačí oprávnění k přibližné poloze; Android při žádosti nabídne
+    i přesnou, ale bez následující volby ji Grošík nevyužívá. Když zapneš
+    „Navrhovat prodejnu podle polohy“ (výchozí vypnuto), použije přesnou polohu
+    a porovná ji v telefonu s tvými dřívějšími platbami. Ukládá ji dál jen
+    zaokrouhlenou a nikam ji kvůli tomu neposílá. Poloha je u plateb
     v telefonu a v tvých zálohách, do exportu CSV se nedává. Záznam vypneš
     v Nastavení → Zadávání plateb a u každé platby ji jde odebrat.</p>
     <p>Platby z oznámení (Android, výchozí vypnuto): když v Nastavení → Zadávání
@@ -72,7 +76,9 @@ provozní údaje (která funkce běžela a jak rychle).</p>
 
   <div class="card">
     <h2>Smazání dat</h2>
-    <p>Data smažeš v Nastavení (Smazat všechny platby) nebo odinstalací aplikace.
+    <p>Data smažeš v Nastavení (Smazat všechny platby a pak Koš → Vysypat koš)
+    nebo odinstalací aplikace. Smazané platby jinak zůstanou 30 dní v koši.
+    U nové platby se ukládá i název časového pásma telefonu.
     Zálohy na Google Disku smažeš v Disku: Nastavení → Spravovat aplikace →
     Grošík → Smazat skrytá data aplikace.</p>
   </div>
