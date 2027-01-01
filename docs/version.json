@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "1.0.3",
-    "build": 5,
-    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.3/grosik.apk",
-    "sha256": "d462b8ccf0761890a0893cf6de3ca1229cc28a5eea7059f94aa7fdf78c024580",
-    "size": 100802429,
+    "version": "1.0.4",
+    "build": 6,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.4/grosik.apk",
+    "sha256": "870241a559affdfe9968f42e9286197d682b831dcd1c33bc87e272b9ba83f165",
+    "size": 100982737,
     "date": "2027-01-01",
-    "notes": "- Import ze Spendee se zeptá, co s platbami, které už v aplikaci jsou:\n  sloučit bez duplicit (vynechá stejnou částku ve stejný den), sloučit\n  vše, nebo přepsat. Přepsání jde vrátit v Nastavení → „Vrátit přepsaná\n  data“."
+    "notes": "- Koš: smazaná platba (i s účtenkou) v něm zůstane 30 dní. Obnovíš ji\n  hned tlačítkem „Vrátit“, nebo později v Nastavení → Koš, kde ji jde\n  i smazat natrvalo. Do koše jdou i platby z „Smazat všechny platby“.\n- Plánované platby se v seznamu ukážou až po klepnutí na řádek\n  „Naplánováno“ v souhrnu. Dalším klepnutím se zase skryjí. Součet\n  platí do konce zvoleného období, u „Vše“ do konce tohoto měsíce.\n- U nové platby se ukládá časové pásmo, ve kterém jsi ji zadal(a).\n  Uvidíš ho po klepnutí na datum u času a v exportu do CSV.\n- Prodejna podle polohy: kde jsi už platil(a), tam ji Grošík nabídne\n  a jasný případ rovnou předvyplní (od třetí platby v obchodě). Zapneš\n  v Nastavení → Zadávání plateb, potřebuje přesnou polohu. Vše se počítá\n  jen v telefonu.\n- Opraveno: nabídka „Vrátit přepsaná data“ po použití zmizí."
   }
 }
