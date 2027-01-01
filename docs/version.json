@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "1.0.2",
-    "build": 4,
-    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.2/grosik.apk",
-    "sha256": "dd1bb5b3f9fd6358bc070013884eacef6b9546f63ff4fba170b6b11f0ee1bfa1",
-    "size": 100736893,
-    "date": "2026-12-31",
-    "notes": "- Import ze Spendee je ověřený na skutečném exportu. Nové kategorie\n  jako Domov, IT, Rybaření, Motorka, Střelba, Outdoor nebo Prodej\n  dostanou při importu výstižnou ikonu; nové ikony jdou vybrat i ručně.\n- Import ze Spendee převede štítek pojmenovaný jako uložená prodejna nebo\n  osoba (i s emoji, třeba „Hruška 🍐“) do pole prodejna nebo za koho.\n  Před importem uvidíš, co se převede a které štítky vzniknou."
+    "version": "1.0.3",
+    "build": 5,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.3/grosik.apk",
+    "sha256": "d462b8ccf0761890a0893cf6de3ca1229cc28a5eea7059f94aa7fdf78c024580",
+    "size": 100802429,
+    "date": "2027-01-01",
+    "notes": "- Import ze Spendee se zeptá, co s platbami, které už v aplikaci jsou:\n  sloučit bez duplicit (vynechá stejnou částku ve stejný den), sloučit\n  vše, nebo přepsat. Přepsání jde vrátit v Nastavení → „Vrátit přepsaná\n  data“."
   }
 }
