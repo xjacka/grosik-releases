@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "1.0.6",
-    "build": 8,
-    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.6/grosik.apk",
-    "sha256": "0f37abb4465c2ffefd5097f8c53706517ecf18b8b39cf962cc3b51da3ee62d08",
-    "size": 100982841,
+    "version": "1.0.7",
+    "build": 9,
+    "apk": "https://github.com/xjacka/grosik-releases/releases/download/v1.0.7/grosik.apk",
+    "sha256": "f587b3f983bf48ed5bc2d013cf575512c53810099cb9c4852ea7111951713cc0",
+    "size": 101163185,
     "date": "2027-01-01",
-    "notes": "- Kategorie mají pevné pořadí, samy se už nepřehazují podle toho, jak\n  často je používáš. Jsou podle abecedy, dokud si je v Nastavení →\n  Kategorie nepřetáhneš podle sebe; tlačítkem nahoře se k abecedě\n  vrátíš. Dřívější ruční pořadí je potřeba nastavit znovu.\n- Opraveno: u jízdenky na autobus Grošík nenavrhne kategorii „Auto“."
+    "notes": "- Povinné a nepovinné výdaje: u každé kategorie určíš, jestli je povinná,\n  a Analýza ukáže, kolik měsíčně opravdu potřebuješ a kde se dá ušetřit.\n  Běžné kategorie jsou předvyplněné, zkontroluješ je ikonou na kartě.\n  Výjimku u jedné platby nastavíš při její úpravě ikonou štítu, výdaje jde\n  podle toho i filtrovat.\n- Analýza: „Pevné a proměnlivé výdaje“ se dělí jen podle toho, jestli se\n  platba opakuje. Největší výdaje jde rozbalit na deset.\n- Seznam plateb je úspornější: povinný výdaj a „za koho“ ukazují jen\n  malé ikonky, „kdo platil“ počáteční písmeno v rohu ikonky kategorie,\n  a jen když to nejsi ty.\n- Analýza: u roku a „Vše“ nová karta „Měsíční průměr podle kategorií“ –\n  kolik za kterou kategorii průměrně utratíš za měsíc. Počítají se jen\n  celé měsíce, stejně nově i průměr u „Za koho“.\n- Opraveno: srovnání „než minulý měsíc ke stejnému dni“ počítá celé dny.\n  Dřív z minulého měsíce vynechalo platby z pozdější hodiny, než je teď,\n  a ukazovalo, že utrácíš víc.\n- Opraveno: průměr na den, na měsíc a podle dne v týdnu nepočítá platby\n  zapsané na budoucí dny a ve „Vše“ se nemění podle filtru. „Neobvyklé\n  výdaje“ počítají i měsíce, kdy se v kategorii neutrácelo.\n- Srovnání se neukazuje u období, které ještě nezačalo, ani když některá\n  platba nemá kurz. Karta místo toho řekne, kolik plateb kurz nemá.\n- Opraveno: kategorie předvyplněná podle prodejny zmizí, když prodejnu\n  změníš. Výdaj už nejde uložit do příjmové kategorie.\n- Opraveno: platby z oznámení – druhá stejná platba za den se neztratí\n  a totéž oznámení poslané znovu nebo po půlnoci se nenabídne dvakrát.\n- Opraveno: po „Vrátit obnovu“ nechybí fotky účtenek a lhůta pro jejich\n  smazání na konci měsíce nevyprší o pár dní dřív.\n- Opraveno: změna hodiny u opakované platby k 31. dni nepřesune ostatní\n  platby na 28. Návrat do aplikace po půlnoci ukáže správný den.\n- Import ze Spendee nezdvojí platby z ciziny kolem půlnoci a upozorní na\n  platby, které máš v koši.\n- Štítky, osoby a prodejny se řadí podle české abecedy."
   }
 }
